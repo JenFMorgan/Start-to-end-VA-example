@@ -1,0 +1,3 @@
+[submodule "lume_model"]
+	path = lume_model
+	url = https://github.com/JenFMorgan/FEL_lume_model.git
